@@ -72,7 +72,8 @@
       /* ---------- CA, one compact bar ---------- */
       .ca-box { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; background: var(--card); color: var(--card-ink); border: 4px solid var(--line); border-radius: 20px; box-shadow: 7px 7px 0 var(--shadow); padding: 14px 20px; }
       .ca-label { font-size: 11px; font-weight: 800; letter-spacing: .22em; text-transform: uppercase; opacity: .75; }
-      .ca-value { font-family: "Luckiest Guy", sans-serif; font-size: clamp(22px, 5vw, 32px); line-height: 1.1; }
+      .ca-value { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 700; font-size: clamp(15px, 3.4vw, 21px); line-height: 1.35; overflow-wrap: anywhere; }
+      .ca-actions { display: flex; flex-wrap: wrap; gap: 8px; }
       .ca-note { margin: 0; font-size: 14px; line-height: 1.5; flex: 1 1 280px; }
       .ca-note strong { color: var(--red); }
 
@@ -209,6 +210,7 @@
           <p class="tagline-id">Fried fresh, on the spot!</p>
           <p class="tagline-en">Freshly fried · Always hot</p>
           <div class="hero-actions">
+            <a class="btn btn-teal" href="https://pump.fun/coin/7Gy5MvNZPVWicmbBgtndskeV7ziWRymTqr1CcgwSpump" target="_blank" rel="noopener">Buy $TAHU</a>
             <button class="btn btn-fry" id="fryBtn" type="button">Fry Me!</button>
             <a class="btn btn-x" href="https://x.com/rungkad_sl" target="_blank" rel="noopener">Follow on X · @rungkad_sl</a>
           </div>
@@ -221,10 +223,14 @@
 
       <div class="ca-box">
         <div>
-          <div class="ca-label">Contract Address (CA)</div>
-          <div class="ca-value">Still Frying…</div>
+          <div class="ca-label">Official Contract Address (CA) · Live Now</div>
+          <div class="ca-value" id="caValue">7Gy5MvNZPVWicmbBgtndskeV7ziWRymTqr1CcgwSpump</div>
         </div>
-        <p class="ca-note">The official CA will be announced here and on X at launch. <strong>Never buy from any other CA</strong> — anything claiming to be $TAHU before the official announcement is a copycat.</p>
+        <div class="ca-actions">
+          <button class="btn btn-teal btn-small" id="copyCaBtn" type="button">Copy CA</button>
+          <a class="btn btn-fry btn-small" href="https://pump.fun/coin/7Gy5MvNZPVWicmbBgtndskeV7ziWRymTqr1CcgwSpump" target="_blank" rel="noopener">Buy on Pump.fun</a>
+        </div>
+        <p class="ca-note">$TAHU is live! This is the one and only official CA. <strong>Never buy from any other CA</strong> — anything else claiming to be $TAHU is a copycat.</p>
       </div>
 
       <nav class="quick" aria-label="Jump to a section">
@@ -302,11 +308,11 @@
         <details class="fold" id="fold-how">
           <summary>How to Buy</summary>
           <div class="fold-body">
-            <p class="lede">Once the official CA is announced, here's how it works. Learn the steps now so you don't panic when the pan is hot.</p>
+            <p class="lede">$TAHU is live on Pump.fun. Here's how to get yours while the pan is hot.</p>
             <div class="steps">
               <div class="step"><span class="step-tag">Step 1</span><h3>Get a Solana wallet</h3><p>Install a wallet like Phantom and store your seed phrase somewhere safe. Never share it.</p></div>
               <div class="step"><span class="step-tag">Step 2</span><h3>Load up on SOL</h3><p>Buy SOL on an exchange, send it to your wallet, and keep a little aside for fees.</p></div>
-              <div class="step"><span class="step-tag">Step 3</span><h3>Copy the official CA</h3><p>Only from this page or the official X. Check it character by character — copycats differ by one or two.</p></div>
+              <div class="step"><span class="step-tag">Step 3</span><h3>Copy the official CA</h3><p>Use the Copy CA button in the box above, or copy it from the official X. Check it character by character — copycats differ by one or two.</p></div>
               <div class="step"><span class="step-tag">Step 4</span><h3>Swap SOL for $TAHU</h3><p>Paste the CA into your Solana trading app and swap. Only money you can afford to lose — this is a meme, not a savings account.</p></div>
             </div>
           </div>
@@ -317,9 +323,9 @@
           <div class="fold-body">
             <p class="lede">A memecoin with something behind it. Four phases, fried in order — no skipping straight to dessert.</p>
             <div class="phases">
-              <div class="phase"><span class="phase-tag">Phase 1</span><h3>The Fryer Heats Up</h3>
-                <ul><li>Launch on Pump.fun</li><li>Official CA announced here and on X — the only one to trust</li><li>Community chat opens</li><li>Daily memes and a free meme pack</li></ul></div>
-              <div class="phase now"><span class="phase-tag">Phase 2 · Game above</span><h3>First Batch</h3>
+              <div class="phase now"><span class="phase-tag">Phase 1 · Live</span><h3>The Fryer Heats Up</h3>
+                <ul><li>Launched on Pump.fun</li><li>Official CA live here and on X — the only one to trust</li><li>Community chat opens</li><li>Daily memes and a free meme pack</li></ul></div>
+              <div class="phase"><span class="phase-tag">Phase 2 · Game above</span><h3>First Batch</h3>
                 <ul><li>“Golden Timing” fry game + leaderboard</li><li>Weekly meme contest, winners featured on X and here</li><li>Community votes on what gets built next</li></ul></div>
               <div class="phase"><span class="phase-tag">Phase 3</span><h3>The Cart Rolls Out</h3>
                 <p>A real $TAHU tahu bulat cart. Photos and videos of actual frying become the content, and holders who show up get treated. Other coins are just pictures — this one you can eat.</p></div>
@@ -373,10 +379,10 @@
         <details class="fold faq" id="fold-faq">
           <summary>FAQ</summary>
           <div class="fold-body">
-            <details><summary>Has it launched yet?</summary><p>Not yet — $TAHU is still in the pan. The official CA will be announced on this page and on X @rungkad_sl at launch. Until then, any coin claiming to be $TAHU is not from us.</p></details>
+            <details><summary>Has it launched yet?</summary><p>Yes — $TAHU is live on Pump.fun! The official CA is <strong>7Gy5MvNZPVWicmbBgtndskeV7ziWRymTqr1CcgwSpump</strong>. Copy it from the box at the top of this page, and never buy from any other CA.</p></details>
             <details><summary>Why round tofu?</summary><p>Because no Indonesian meme is more beloved by ordinary people. “Digoreng dadakan” — fried fresh on the spot — is a phrase everyone knows by heart, the character is round and cute, and daily content writes itself: tofu frying, tofu queuing, tofu cruising.</p></details>
             <details><summary>Does $TAHU promise profits?</summary><p>No. Anyone promising profits from a memecoin should be treated with suspicion. $TAHU is entertainment and community — its price can go up, down, or to zero.</p></details>
-            <details><summary>Is Phase 2 live already?</summary><p>You're looking at the preview. The Golden Timing fry game, meme contest, and community vote work right now on this page; global rankings and official votes switch on when Phase 2 launches after the coin.</p></details>
+            <details><summary>Is Phase 2 live already?</summary><p>You're looking at the preview. The Golden Timing fry game, meme contest, and community vote work right now on this page; global rankings and official votes are still being fried up.</p></details>
             <details><summary>How can I join in?</summary><p>Follow @rungkad_sl on X, grab the memes from the gallery, and post your own versions. A lively community is the main seasoning.</p></details>
           </div>
         </details>
@@ -829,6 +835,12 @@
             navigator.clipboard.writeText(text).then(done, fallback);
           } else { fallback(); }
         }
+
+        document.getElementById("copyCaBtn").addEventListener("click", function () {
+          copyText(document.getElementById("caValue").textContent.trim(),
+            "CA copied. Double-check it before you buy!",
+            "Copy didn't work here — long-press the CA to copy it.");
+        });
 
         document.getElementById("copyCaptionBtn").addEventListener("click", function () {
           copyText(document.getElementById("contestCaption").textContent.trim(),
